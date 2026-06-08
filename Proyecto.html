@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proyecto - Dinoflagelados</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #020B16;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            border-bottom: 2px solid rgba(0, 224, 255, 0.2);
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 140px 20px 60px 20px;
+        }
+
+        .content-box {
+            background: rgba(5, 9, 18, 0.85); 
+            border: 2px dashed rgba(0, 224, 255, 0.4); 
+            border-radius: 8px;
+            padding: 35px;
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 26px;
+            color: #00E0FF;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 0 0 10px rgba(0, 224, 255, 0.3);
+        }
+
+        .project-text {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #D5E4EF;
+            text-align: justify;
+        }
+
+        .objectives-list {
+            list-style: none;
+        }
+        .objectives-list li {
+            font-size: 16px;
+            color: #D5E4EF;
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        .objectives-list li::before {
+            content: "•";
+            color: #00E0FF;
+            font-size: 22px;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .project-card-img {
+            max-width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid rgba(0, 224, 255, 0.3);
+            box-shadow: 0 0 15px rgba(0, 224, 255, 0.15);
+        }
+
+        /* Contenedores pequeños y centrados para la sección experimental */
+        .experimental-img-container {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            max-height: 200px;
+            background: rgba(2, 11, 22, 0.8);
+            border: 1px dashed rgba(0, 224, 255, 0.25);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px auto;
+            padding: 8px;
+            overflow: hidden;
+        }
+
+        .experimental-img-container img {
+            max-width: 100%;
+            max-height: 185px;
+            height: auto;
+            width: auto;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <table width="100%" border="0" cellpadding="15" cellspacing="0">
+        <tr>
+            <td align="left" style="padding-left: 20px;">
+                <font face="Poppins" size="5" color="#00E0FF"><b>Harkness Institute - Dinoflagellates</b></font>
+            </td>
+            <td align="right" style="padding-right: 20px;">
+                <font size="3">
+                    <a href="Index.html" style="color: white; text-decoration: none; margin-left: 20px;">Index</a>
+                    <a href="Proyecto.html" style="color: white; text-decoration: none; margin-left: 20px;">Project</a>
+                    <a href="principal.html" style="color: white; text-decoration: none; margin-left: 20px;">Research</a>
+                    <a href="Galeria.html" style="color: white; text-decoration: none; margin-left: 20px;">Gallery</a>
+                    <a href="Referencias.html" style="color: white; text-decoration: none; margin-left: 20px;">References</a>
+                </font>
+            </td>
+        </tr>
+    </table>
+</header>
+
+<div class="main-container">
+
+    <div style="text-align: center; margin-bottom: 60px;">
+        <h1 style="font-family: 'Poppins', sans-serif; font-size: 55px; font-weight: 800; line-height: 1.2; margin-bottom: 15px;">
+            Our <span style="color: #00E0FF; text-shadow: 0 0 20px #00A0FF;">Project</span>
+        </h1>
+        <p style="max-width: 750px; margin: 0 auto; color: #8CA2B3; font-size: 17px; line-height: 1.6;">
+            Exploring the physiological mechanics of marine dinoflagellates and their vital role as ecological indicators through bioenergetics.
+        </p>
+    </div>
+
+    <div class="content-box">
+        <h2 class="section-title">Introduction</h2>
+        <p class="project-text">
+            Bioluminescence is a highly efficient evolutionary adaptation that converts chemical energy into "cold light," serving as a vital survival mechanism in the ocean's darkest zones. Despite emerging independently across various species through convergent evolution, dinoflagellates stand out as exceptional single-celled organisms capable of coupling physical stimuli with chemical reactions to emit striking flashes of blue light.
+
+            Ecologically, these microscopic organisms utilize their light as a powerful nocturnal defense mechanism to repel larger predators.
+        </p>
+    </div>
+
+    <div class="content-box">
+        <h2 class="section-title">Main Research</h2>
+        
+        <p class="project-text" style="margin-bottom: 15px;">
+            Bioluminescence is a highly efficient chemical reaction that converts chemical energy into visible "cold light" with almost zero heat production. Occurring primarily as an evolutionary adaptation in dark marine environments, organisms utilize this light for camouflage, hunting, and mating. The core reaction relies on <strong>luciferin</strong> (the substrate), <strong>luciferase</strong> (the catalytic enzyme), and <strong>Oxygen (O₂)</strong> to oxidize the substrate (Bioluminescence Fact Sheet - Deep Ocean Education Project, 2026):
+        </p>
+
+        <div style="text-align: center; margin: 20px 0; font-family: 'Poppins', sans-serif; font-size: 14px; color: #00E0FF; background: rgba(0, 224, 255, 0.05); padding: 15px; border-radius: 6px; border: 1px solid rgba(0, 224, 255, 0.15);">
+            Luciferin + O₂ <span style="color: #fff;">&rarr; (Luciferase) &rarr;</span> Oxyluciferin* &rarr; Oxyluciferin + Light
+        </div>
+
+        <p class="project-text">
+            While many marine organisms rely on a symbiotic relationship with bioluminescent bacteria (like <i>Vibrio fischeri</i>) housed in specialized light organs to survive, others generate their own light. This project focuses specifically on <strong>dinoflagellates</strong>, a microscopic plankton responsible for glowing blue ocean waves. Unlike species dependent on neural pathways or ATP molecules, dinoflagellates are unique because they rely on a <strong>physical trigger</strong> to spark their internal light-emitting reaction (Bioluminescence, n.d.)(Syed & Anderson, 2021).
+        </p>
+    </div>
+
+    <div class="content-box" style="padding-bottom: 40px;">
+        <h2 class="section-title" style="margin-bottom: 35px;">Specimen & Cellular Architecture Analysis</h2>
+
+        <table width="100%" border="0" cellpadding="0" cellspacing="25" style="table-layout: fixed; width: 100%;">
+            <tr align="center" valign="top">
+                <td>
+                    <img src="dinoflagelados.png" alt="Especimen 1" class="project-card-img" style="width: 100%; height: 180px; object-fit: cover;">
+                    <p style="font-size: 15px; color: #00E0FF; margin-top: 12px; font-weight: 600; font-family: 'Poppins', sans-serif;">Noctiluca Scintillans</p>
+                    <div style="text-align: justify; font-size: 12px; color: #D5E4EF; line-height: 1.6; margin-top: 8px;">
+                        A single-celled marine primary producer that relies on evolutionary tri-trophic interactions for survival. Lacking physical defenses to outswim predators like copepods, it utilizes a <strong>"Burglar Alarm" mechanism</strong>. When physically agitated, it emits a powerful flash of cold light to reveal the grazer's silhouette, attracting secondary visual predators (small fish) to eliminate the threat (Bioluminescence, n.d.).
+
+                    </div>
+                </td>
+                
+                <td>
+                    <img src="scintillon.jpeg" alt="Especimen 2" class="project-card-img" style="width: 100%; height: 180px; object-fit: cover;">
+                    <p style="font-size: 15px; color: #00E0FF; margin-top: 12px; font-weight: 600; font-family: 'Poppins', sans-serif;">Scintillon Organelle</p>
+                    <div style="text-align: justify; font-size: 12px; color: #D5E4EF; line-height: 1.6; margin-top: 8px;">
+                        The specialized cytoplasmic sphere where the bioluminescent reaction takes place. At a resting cytoplasm pH of 8.0, the light-producing substrate (luciferin) is safely immobilized by a Luciferin-Binding Protein (LBP). When an action potential reaches the scintillon, a massive influx of protons (H+) drops the internal environment's pH to <strong>6.3</strong>, freeing the luciferin to bind with luciferase and oxidize into light (Bioluminescence, n.d.)(Syed & Anderson, 2021).
+
+
+                    </div>
+                </td>
+                
+                <td>
+                    <img src="vauola.jpeg" alt="Especimen 3" class="project-card-img" style="width: 100%; height: 180px; object-fit: cover;">
+                    <p style="font-size: 15px; color: #00E0FF; margin-top: 12px; font-weight: 600; font-family: 'Poppins', sans-serif;">Vacuole Membrane</p>
+                    <div style="text-align: justify; font-size: 12px; color: #D5E4EF; line-height: 1.6; margin-top: 8px;">
+                        The cell's main acidic reservoir, maintaining a critical metabolic internal <b>pH of 4.5</b> via active ATP proton pumps. When a physical shear stress crashes against the cell wall, voltage-gated ion channels open along this membrane, generating the primary action potential. Heavy metal contamination like <b>Cu+2, Pb+2 and Hg+2</b> attacks this barrier directly via lipid peroxidation, causing proton leakage that ruins the electrochemical gradient (Bioluminescence, n.d.)(Syed & Anderson, 2021).
+
+
+                    </div>
+                </td>
+            </tr>
+
+            <tr align="center" valign="top">
+                <td colspan="1" style="padding-top: 35px;">
+                    <div style="background: rgba(5, 9, 18, 0.5); border: 1px solid rgba(0, 224, 255, 0.15); border-radius: 8px; padding: 15px;">
+                        <img src="mindmap.png" alt="Tri-Trophic Diagram" style="width: 100%; max-height: 320px; object-fit: contain; display: block; margin: 0 auto;">
+                    </div>
+                    <p style="font-size: 14px; color: #43ffe6; margin-top: 15px; font-weight: 600; font-family: 'Poppins', sans-serif;">1. Tri-Trophic Diagram</p>
+                </td>
+
+                <td colspan="2" style="padding-top: 35px;">
+                    <div style="background: rgba(5, 9, 18, 0.5); border: 1px solid rgba(0, 224, 255, 0.15); border-radius: 8px; padding: 15px;">
+                        <img src="defense.jpg" alt="Burglar Alarm Interaction" style="width: 100%; max-height: 320px; object-fit: contain; display: block; margin: 0 auto;">
+                    </div>
+                    <p style="font-size: 14px; color: #43ffe6; margin-top: 15px; font-weight: 600; font-family: 'Poppins', sans-serif; text-align: left; padding-left: 10px;">2. Tri-Trophic Interaction ("Burglar Alarm")</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="content-box">
+        <h2 class="section-title">Experimental Setup & Biosensor Analysis</h2>
+        
+        <p class="project-text" style="margin-bottom: 20px;">
+For the ecotoxicological bioassay, individuals of<i> Noctiluca scintillans </i>are maintained in nutrient-enriched seawater with a constant limitation in temperature below 25°C while keeping the natural photoperiod stable to maintain their circardian rhythms. The method isolates two individual groups: a clean control group, and an experimental tank filled with solutions of heavy metals. Kinetic light emissions are mapped by mechanically inducing fluid shear stress through controlled pipetting (Syed & Anderson, 2021)(Chapman & Chapman, 2022). .
+.        </p>
+
+        <p class="project-text" style="margin-bottom: 15px;">
+            When industrial contaminants such as Copper (Cu+2), Lead (Pb+2), and Mercury (Hg+2) interact with cell-bound molecular Oxygen (O2), they catalyze a devastating biochemical cascade. Through the metal-driven <b>Fenton and Haber-Weiss path</b>, these transition elements generate highly harmful Reactive Oxygen Species (ROS), principally the hydroxyl radical (OH)  (Perin et al., 2022) .
+:
+        </p>
+
+        <div style="text-align: center; margin: 20px 0; font-family: 'Poppins', sans-serif; font-size: 14px; color: #00E0FF; background: rgba(0, 224, 255, 0.05); padding: 15px; border-radius: 6px; border: 1px solid rgba(0, 224, 255, 0.15);">
+    M<sup>n+</sup> + H<sub>2</sub>O<sub>2</sub> <span style="color: #fff;">&rarr;</span> M<sup>(n+1)+</sup> + &bull;OH + OH<sup>-</sup> <span style="color: #8CA2B3; margin-left: 15px;">[ROS Generation]</span>
+</div>
+
+        <p class="project-text" style="margin-bottom: 25px;">
+The reactive OH radicals attack all the polyunsaturated fatty acids in formulated inside the vacuole and cell membranes instantly. This procedure is generally referred to as <b>lipid peroxidation</b>, which denatures the lipid matrix along with disintegrates membrane permeability. Follow-up studies (described below) characterized the effects of growth media components on toxicity, determined cell mortality before individual cells disintegrate, and quantified the rapid and dose-dependent reduction in blue light emission caused by proton leakage (Chapman & Chapman, 2022).        </p>
+
+        <table width="100%" border="0" cellpadding="0" cellspacing="15" style="table-layout: fixed; width: 100%;">
+            <tr align="center" valign="top">
+                <td>
+                    <div class="experimental-img-container">
+                        <img src="noccreated.png" alt="container">
+                    </div>
+                    <p style="font-size: 13px; color: #00E0FF; margin-top: 8px; font-weight: 600; font-family: 'Poppins', sans-serif;">Lab Expectancy</p>
+                </td>
+                <td>
+                    <div class="experimental-img-container">
+                        <img src="ROS.png" alt="ROS examples">
+                    </div>
+                    <p style="font-size: 13px; color: #00E0FF; margin-top: 8px; font-weight: 600; font-family: 'Poppins', sans-serif;">ROS Examples</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="content-box">
+        <h2 class="section-title">Conclusion</h2>
+        <p class="project-text">
+            In conclusion, this research shows that bioluminescence in marine dinoflagellates is not just a visual event, but rather, it is actually a very complex, finely tuned biochemical activity that is completely intertwined with the cellular integrity of the organism and its survival. The proton gradient, which lowers the scintillon pH to 6.3, thus allowing luciferase enzyme activation, is the basis for light production because it regulates structural homeostasis in the cell. Ecotoxicological frameworks, such as the Microtox® assay system, provide an example of how heavy metal contaminants impart rapid lipid peroxidation and denature ion channels creating an immediate and dose-dependent reduction of luminescent intensity.
+
+        </p>
+        <br>
+        <p class="project-text">
+            Ultimately, chemical disruption does not merely silence a microscopic flash; it triggers an ecological cascade. Suppressing the dinoflagellates' ability to signal effectively dismantles their evolutionary "Burglar Alarm" defense, leaving them vulnerable to unchecked grazing by zooplankton and disrupting the balance of the tri-trophic marine food chain. The findings of this research validate the viability of utilizing bioluminescent dinoflagellates as highly efficient, cost-effective bioassays. Safeguarding these microscopic organisms is vital, as their light remains a brilliant, measurable indicator of the unseen chemical health of our global oceans.
+        </p>
+    </div>
+
+</div>
+
+<footer style="background-color: #000205; padding: 40px 20px; border-top: 1px solid rgba(0, 224, 255, 0.1);">
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="center" style="color: #8CA2B3; font-size: 12px;">
+                Bautista Zena Mendivil, Danilo Contreras Cipriani y Edgar Marrón Sahagún • Harkness Institute — Dinoflagelados
+            </td>
+        </tr>
+    </table>
+</footer>
+
+</body>
+</html>

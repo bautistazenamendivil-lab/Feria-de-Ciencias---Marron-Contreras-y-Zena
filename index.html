@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bioluminescent Organisms</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #020B16;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            border-bottom: 2px solid rgba(0, 224, 255, 0.2);
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.3)), url('bio.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 120px 40px 60px 40px; 
+        }
+
+        .hero-container {
+            width: 100%;
+            max-width: 1400px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .proyecto-section {
+            background: url('bio2.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .proyecto-box {
+            background: rgba(5, 9, 18, 0.85); 
+            border: 2px dashed rgba(0, 224, 255, 0.4); 
+            border-radius: 8px;
+            padding: 20px 15px;
+        }
+        .proyecto-box summary {
+            cursor: pointer;
+            font-weight: 700;
+            outline: none;
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <table width="100%" border="0" cellpadding="10" cellspacing="0">
+        <tr>
+            <td align="left" style="padding-left: 20px;">
+                <font face="Poppins" size="5" color="#00E0FF"><b>Harkness Institute - Dinoflagellates</b></font>
+            </td>
+            <td align="right" style="padding-right: 20px;">
+                <font size="3">
+                    <a href="Index.html" style="color: white; text-decoration: none; margin-left: 20px;">Index</a>
+                    <a href="Proyecto.html" style="color: white; text-decoration: none; margin-left: 20px;">Project</a>
+                    <a href="principal.html" style="color: white; text-decoration: none; margin-left: 20px;">Research</a>
+                    <a href="Galeria.html" style="color: white; text-decoration: none; margin-left: 20px;">Gallery</a>
+                    <a href="referencias.html" style="color: white; text-decoration: none; margin-left: 20px;">References</a>
+                </font>
+            </td>
+        </tr>
+    </table>
+</header>
+
+<section class="hero">
+    <div class="hero-container">
+        
+        <div style="max-width: 600px; flex: 1; min-width: 300px;">
+            <h1 style="font-family: 'Poppins', sans-serif; font-size: 70px; line-height: 1.1; margin-bottom: 20px; font-weight: 800;">
+                <span style="color: #00E0FF; text-shadow: 0 0 20px #00A0FF;">Bioluminescent</span>
+                 <br> algae
+            </h1>
+            
+            <p style="font-size: 19px; line-height: 1.6; color: #D5E4EF; margin-bottom: 40px;">
+                Explore the flashes of light in the darkness of the ocean. The mystery of the <b><span style="color: #00E0FF; text-shadow: 0 0 20px #00A0FF;">Dinoflagellates</span></b>It reveals how nature is able to transform chemical energy to challenge and ensure its survival.
+            </p>
+
+            <table border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                    <td bgcolor="#00E0FF" style="padding: 12px 25px; border-radius: 4px;">
+                        <a href="Proyecto.html" style="color: #02131f; text-decoration: none; font-weight: 600;">Discover more</a>
+                    </td>
+                    <td width="15"></td>
+                    <td style="padding: 12px 25px; border-radius: 4px; border: 2px solid #00e0ff; background-color: rgba(0,0,0,0.4);">
+                        <a href="Galeria.html" style="color: #00e0ff; text-decoration: none; font-weight: 600;">See phenomenom</a>       
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+     <div style="flex: 1; display: flex; justify-content: flex-end; min-width: 320px;">
+    <iframe id="documentaryVideo" 
+            src="https://www.youtube.com/embed/lj-GiwocgeU?autoplay=1&mute=1&loop=1&playlist=lj-GiwocgeU&playsinline=1&enablejsapi=1" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen 
+            style="
+                height: 300px;
+                width: 90%;
+                max-width: 680px; 
+                border-radius: 8px;
+                border: 2px solid rgba(0, 224, 255, 0.4);
+                box-shadow: 0 0 35px rgba(0, 224, 255, 0.25);
+            ">
+    </iframe>
+</div>
+</section>
+
+<section id="description-centered-section" style="padding: 90px 20px 60px 20px;">
+   <div style="max-width: 900px; margin: 0 auto; text-align: center; position: relative; overflow: hidden; padding: 20px 0;">
+    
+    <div style="width: 100%; overflow: hidden; white-space: nowrap; margin-bottom: 15px; pointer-events: none;">
+        <div style="display: inline-block; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 700; color: rgba(0, 224, 255, 0.25); letter-spacing: 6px; text-transform: uppercase; animation: marqueeTimeline 15s linear infinite;">
+            • DINOFLAGELLATES • NOCTILUCA SCINTILLANS • MARINE ECOSYSTEMS • COLD LIGHT • SCINTILLON ORGANELLE • DINOFLAGELLATES • NOCTILUCA SCINTILLANS • MARINE ECOSYSTEMS • COLD LIGHT • SCINTILLON ORGANELLE &nbsp;
+<!-- marquesina con css para darle el efecto de opaco y como subtítulo -->
+        </div>
+        <div style="display: inline-block; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 700; color: rgba(0, 224, 255, 0.25); letter-spacing: 6px; text-transform: uppercase; animation: marqueeTimeline 15s linear infinite;">
+            • DINOFLAGELLATES • NOCTILUCA SCINTILLANS • MARINE ECOSYSTEMS • COLD LIGHT • SCINTILLON ORGANELLE • DINOFLAGELLATES • NOCTILUCA SCINTILLANS • MARINE ECOSYSTEMS • COLD LIGHT • SCINTILLON ORGANELLE &nbsp;
+        </div>
+    </div>
+
+    <h2 style="font-family: 'Poppins', sans-serif; font-size:58px; line-height:1.2; margin-bottom:25px; font-weight:800; color: white;">
+        What is <span style="color: #00E0FF; text-shadow: 0 0 20px #00A0FF;">bioluminescence?</span>
+    </h2>
+
+    <style>
+        @keyframes marqueeTimeline {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+    </style>
+</div>
+        <p style="font-size:24px; line-height:1.8; color:#D5E4EF; text-align: center;">
+            Bioluminescence is the ability of certain marine organisms to emit light through natural chemical reactions. It can be observed on beaches, in algae, and in deep-sea species (Bioluminescence Fact Sheet - Deep Ocean Education Project, 2026).
+        </p>
+    </div>
+</section>
+
+<section id="tabla-section" style="padding: 40px 40px 80px 40px;">
+    <table style="
+        width:100%;
+        border-collapse:collapse;
+        background: rgba(5, 9, 18, 0.85); 
+        border: 2px dashed rgba(0, 224, 255, 0.4); 
+        border-radius: 8px;
+        overflow:hidden;
+    ">
+        <tr>
+            <th style="
+                background: rgba(0, 224, 255, 0.1);
+                color: #00E0FF;
+                padding: 22px;
+                font-size: 20px;
+                font-family: 'Poppins', sans-serif;
+                font-weight: 700;
+                border-bottom: 2px solid rgba(0, 224, 255, 0.2);
+            ">
+                Types of bioluminescence
+            </th>
+            <th style="
+                background: rgba(0, 224, 255, 0.1);
+                color: #00E0FF;
+                padding: 22px;
+                font-size: 20px;
+                font-family: 'Poppins', sans-serif;
+                font-weight: 700;
+                border-bottom: 2px solid rgba(0, 224, 255, 0.2);
+            ">
+                Examples of Organisms
+            </th>
+            <th style="
+                background: rgba(0, 224, 255, 0.1);
+                color: #00E0FF;
+                padding: 22px;
+                font-size: 20px;
+                font-family: 'Poppins', sans-serif;
+                font-weight: 700;
+                border-bottom: 2px solid rgba(0, 224, 255, 0.2);
+            ">
+                Mechanisms and Main function
+            </th>
+        </tr>
+
+        <tr>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF; font-weight: 600;">
+                Luciferin +<br>Luciferase
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+                <ul>
+                <li>Fireflies (Lampyridae)</li><br>
+                <li> Fungi (Panellus stipticus, Armillaria mellea)</li><br>
+                <li> Deep-sea fish (anglerfish Lophiiformes, lanternfish Myctophidae)</li><br>
+                <li>Squids (Watasenia scintillans)</li> <br>
+            </ul>
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+               <ul> 
+                <li>Oxidation of luciferin catalyzed by the enzyme luciferase</li><br>
+                
+                <li> Communication and mating</li><br>
+                <li>Prey attraction</li><br>
+                <li>Predator defense</li><br>
+            </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF; font-weight: 600;">
+                Luciferin +<br>Photoproteins
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+                <ul>
+                <li> Jellyfish (Aequorea victoria)</li><br>
+                <li> Corals</li><br>
+                <li> Some ctenophores (comb jellies)</li><br>
+            </ul>
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+                             <ul>
+                <li> Reaction activated by calcium ions</li><br>
+                <li> Defensive signals</li><br>
+                <li> Short flashes to confuse predators</li><br>
+            </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF; font-weight: 600;">
+                Bacterial<br>Bioluminescence
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+                <ul>
+                <li> Marine bacteria (Vibrio fischeri, Photobacterium)</li><br>
+                <li> Fish with luminous organs colonized by bacteria</li><br>
+            </ul>
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+         <ul>
+                <li> Light produced by colonies of symbiotic bacteria</li><br>
+                <li> Counter-illumination camouflage</li><br>
+                <li> Prey attraction</li><br>
+                <li> Communication</li><br>
+            </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF; font-weight: 600;">
+                Fungal<br>Bioluminescence
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+                <ul>
+                <li> Mycena chlorophos</li><br>
+                <li> Omphalotus olearius</li><br>
+                <li> Neonothopanus gardneri</li><br>
+            </ul>
+            </td>
+            <td style="padding:22px; border:1px solid rgba(0, 224, 255, 0.15); font-size:17px; color:#D5E4EF;">
+                Variations of fungal luciferin<br><br>
+                <ul>
+                <li> Attracting insects to disperse spores</li>
+            </ul>
+            </td>
+           <br>
+
+        </tr>
+    </table>
+    (Viviani et al., 2020)(Kotlobay et al., 2018)
+
+</section>
+
+<section id="proyecto-section" class="proyecto-section" style="padding: 80px 20px;">
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font face="Montserrat" size="6">
+                    <b>About the <span style="color: #00E0FF; text-shadow: 0 0 10px #00A0FF;">Project</span></b>
+                </font>
+                <br><br><br><br>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table width="100%" border="0" cellspacing="15" cellpadding="0" style="table-layout: fixed;">
+                    <tr>
+                        <td valign="top">
+                            <details class="proyecto-box">
+                                <summary><font color="#00E0FF">Motivations</font></summary>
+                                <br>
+                                <font size="2" color="#D5E4EF">Understanding how nature manages to create organisms capable of generating their own energy through chemical reactions and <span style="color: #00E0FF; text-shadow: 0 0 10px #00A0FF;">light.</span></font>
+                            </details>
+                        </td>
+                        
+                        <td valign="top">
+                            <details class="proyecto-box">
+                                <summary><font color="#00E0FF">Objectives</font></summary>
+                                <br>
+                                <font size="2" color="#D5E4EF">Develop a project capable of <span style="color: #00E0FF; text-shadow: 0 0 10px #00A0FF;">take advantage of chemical processes</span> of Bioluminescent Dinoflagellates.</font>
+                            </details>
+                        </td>
+                        
+                        <td valign="top">
+                            <details class="proyecto-box">
+                                <summary><font color="#00E0FF">Hypothesis</font></summary>
+                                <br>
+                                <font size="2" color="#D5E4EF">If dinoflagellate bioluminescence relies on an electrochemical proton (H+) gradient to drop the scintillon pH to 6.3, then exposure to heavy metal contaminants (Cu+2,Pb+2,Hg+2) will decrease <span style="color: #00E0FF; text-shadow: 0 0 10px #00A0FF;"> light emission.</span></font>
+                            </details>
+                        </td>
+                        
+                        <td valign="top">
+                            <details class="proyecto-box">
+                                <summary><font color="#00E0FF">Results</font></summary>
+                                <br>
+                                <font size="2" color="#D5E4EF"> We expect a  high research that will prove that as  <span style="color: #00E0FF; text-shadow: 0 0 10px #00A0FF;">toxicity increases </span>, the cells can work as bioindicators. Contaminated samples will fail to flash under mechanical agitation, confirming cellular disruption and a breakdown of their  <span style="color: #00E0FF; text-shadow: 0 0 10px #00A0FF;">"Burglar Alarm" defense.</span></font>
+                            </details>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</section>
+
+<footer style="background-color: #000205; padding: 40px 20px; border-top: 1px solid rgba(0, 224, 255, 0.1);">
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font size="2" color="#8CA2B3">
+                    Bautista Zena Mendivil, Danilo Contreras Cipriani y Edgar Marrón Sahagún - Edición de Video, Páginas Web y Biology
+                </font>
+            </td>
+        </tr>
+    </table>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery with photos and examples</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #020B16;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Header superior fijo */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            border-bottom: 2px solid rgba(0, 224, 255, 0.2);
+        }
+
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 140px 20px 80px 20px; /* Margen superior para no quedar bajo el header */
+        }
+
+        .gallery-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 2px solid rgba(0, 224, 255, 0.3);
+            box-shadow: 0 0 20px rgba(0, 224, 255, 0.15);
+        }
+
+        .gallery-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #D5E4EF;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <table width="100%" border="0" cellpadding="10" cellspacing="0">
+        <tr>
+            <td align="left" style="padding-left: 20px;">
+                <font face="Poppins" size="5" color="#00E0FF"><b>Harkness Institute - Dinoflagellates</b></font>
+            </td>
+            <td align="right" style="padding-right: 20px;">
+                <font size="3">
+                   <a href="Index.html" style="color: white; text-decoration: none; margin-left: 20px;">Index</a>
+                    <a href="Proyecto.html" style="color: white; text-decoration: none; margin-left: 20px;">Project</a>
+                    <a href="principal.html" style="color: white; text-decoration: none; margin-left: 20px;">Research</a>
+                    <a href="Galeria.html" style="color: white; text-decoration: none; margin-left: 20px;">Gallery</a>
+                    <a href="referencias.html" style="color: white; text-decoration: none; margin-left: 20px;">References</a>
+                </font>
+            </td>
+        </tr>
+    </table>
+</header>
+
+<div class="gallery-container">
+
+    <div style="text-align: center; margin-bottom: 60px;">
+        <h1 style="font-family: 'Poppins', sans-serif; font-size: 52px; font-weight: 700; line-height: 1.2; color: white;">
+            Bioluminescent <br>
+            <span style="color: #00E0FF; text-shadow: 0 0 20px #00A0FF;">Gallery</span>
+        </h1>
+    </div>
+
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" style="table-layout: fixed; width: 100%;">
+        
+        <tr>
+            <td width="45%" align="center" valign="middle" style="padding-bottom: 60px; padding-right: 30px;">
+                <img src="healthy.png" alt="Healthy Dinoflagellate" class="gallery-img" style="width: 80%; max-height: 300px; object-fit: contain; border-radius: 8px; border: 2px solid rgba(0, 224, 255, 0.3); box-shadow: 0 0 15px rgba(0, 224, 255, 0.15);">
+            </td>
+            <td width="55%" valign="middle" style="padding-bottom: 60px;">
+                <p class="gallery-text" style="font-size: 15px; color: #D5E4EF; line-height: 1.7; text-align: justify;">
+                    <strong>Optimal Homeostasis:</strong> This image displays a marine dinoflagellate under ideal, stress-free environmental conditions. With an uncompromised plasma membrane and a highly regulated internal electrochemical proton gradient, the cell maintains its cellular integrity perfectly. When physically stimulated by water movement, it successfully triggers its internal luciferase enzymes to create a bright, characteristic blue bioluminescent flash (Syed & Anderson, 2021).
+.
+                </p>
+            </td>
+        </tr>
+
+        <tr>
+            <td width="45%" valign="middle" style="padding-bottom: 60px; padding-right: 30px;">
+                <p class="gallery-text" style="font-size: 15px; color: #D5E4EF; line-height: 1.7; text-align: justify;">
+                    <strong>Cellular Disruption & Loss of Light:</strong> This microscopic analysis captures a cell continuously exposed to anthropogenic chemical pollutants and heavy metals like. The toxic ions induce rapid lipid peroxidation along the vacuolar membranes, denaturing ion channels and causing severe proton leakage. This results in total loss of luminescence, structural deformation, and imminent cell death (Perin et al., 2022).
+                </p>
+            </td>
+            <td width="55%" align="center" valign="middle" style="padding-bottom: 60px;">
+                <img src="loss of light.jpg" alt="Stressed Dinoflagellate" class="gallery-img" style="width: 60%; max-height: 300px; object-fit: contain; border-radius: 8px; border: 2px solid rgba(255, 0, 85, 0.3); box-shadow: 0 0 15px rgba(255, 0, 85, 0.15);">
+            </td>
+        </tr>
+
+        <tr>
+            <td width="45%" align="center" valign="middle" style="padding-bottom: 20px; padding-right: 30px;">
+                <img src="container.jpg" alt="Ecological Cascade Impact" class="gallery-img" style="width: 100%; max-height: 300px; object-fit: contain; border-radius: 8px; border: 2px solid rgba(0, 224, 255, 0.3); box-shadow: 0 0 15px rgba(0, 224, 255, 0.15);">
+            </td>
+            <td width="55%" valign="middle" style="padding-bottom: 20px;">
+                <p class="gallery-text" style="font-size: 15px; color: #D5E4EF; line-height: 1.7; text-align: justify;">
+                    <b>Trophic Cascade Collapse:</b> The broader ecological impact of chemical silence The dinoflagellate's evolutionary <b>"Burglar Alarm" </b>defense system fails completely when pollution turns off their luminescent ability. The tri-trophic marine food chain breaks down in the absence of a light flash to expose primary grazing predators (e.g. copepods) to visual visual carnivores. This degradation leads to ungrazed grazing populations which obliterate primary producers and thus, entirely disrupts local bioenergetics and marine balance (Perin et al., 2022).
+                </p>
+            </td>
+        </tr>
+
+    </table>
+</div>
+
+<footer style="background-color: #000205; padding: 40px 20px; border-top: 1px solid rgba(0, 224, 255, 0.1);">
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font size="2" color="#8CA2B3">
+                    Bautista Zena Mendivil, Danilo Contreras Cipriani y Edgar Marrón Sahagún - Edición de Video, Páginas Web y Biology
+                </font>
+            </td>
+        </tr>
+    </table>
+</footer>
+
+</body>
+</html>
